@@ -2,7 +2,7 @@
 
 A REST API provides a set of consistent URLs that, when fetched, return data in machine-readable form that may be used by application code.
 
-> Note: The NES-LTER REST API is currently experimental and subject to revision. The number of data types supported will increase as we continue to develop the backend code and flesh out the API. During this development phase, the server will sometimes be taken down for software updates and so will be briefly not available. In addition, there may be bugs and errors encountered even when making correct requests.
+> Note: The NES-LTER REST API is currently experimental and subject to revision. The number of data types supported will increase as we continue to develop the backend code and flesh out the API. During this development phase, the server will sometimes be taken down for software updates and so will be briefly unavailable. In addition, there may be bugs and errors encountered even when making correct requests.
 
 ## Overview
 
