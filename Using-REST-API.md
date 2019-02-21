@@ -14,6 +14,8 @@ Several data types are currently provided:
 * Station metadata
 * Event logs
 
+In addition to fetching the data directly into your code, you can access the URL with your browser and download the data. The downloaded file will have a filename that distinguishes it from other similar files.
+
 ## URL syntax
 
 URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by parameters including a final filename. For example, to fetch CTD cast 8 from en608, use the following URL:
