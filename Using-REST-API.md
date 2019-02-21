@@ -68,6 +68,8 @@ The following code snippets show how to read NES-LTER into your preferred langua
 
 When possible, dates and times are provided in ISO 8601 format. Using those fields typically requires additional parsing. For some datatypes, date and/or time are provided in other formats (e.g., seconds since the beginning of a CTD cast).
 
+If the URL pattern is incorrect or no data is available, the server will respond with HTTP 404, "not found".
+
 ### MATLAB
 
 To read data from one of these URLs from MATLAB, use the following two lines of code.
