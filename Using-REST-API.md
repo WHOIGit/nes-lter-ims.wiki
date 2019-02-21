@@ -62,7 +62,7 @@ For example:
 
 The following code snippets show how to read NES-LTER into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
 
-Dates and times are provided in ISO 8601 format.
+When possible, dates and times are provided in ISO 8601 format. Using those fields typically requires additional parsing. For some datatypes, date and/or time are provided in other formats (e.g., seconds since the beginning of a CTD cast).
 
 ### MATLAB
 
