@@ -44,6 +44,16 @@ Underway data is provided for each cruise. Use a URL based on the following patt
 
 ### Station metadata URL pattern
 
-Station metdata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern:
+Station metadata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern:
 
 > [https://nes-lter-data.whoi.edu/api/stations/en617.csv](https://nes-lter-data.whoi.edu/api/stations/en617.csv)
+
+Station metadata is provided per-cruise because the stations may change from cruise to cruise.
+
+### Event log data
+
+Event logs are available for each cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions.
+
+For example:
+
+> [https://nes-lter-data.whoi.edu/api/events/en627.csv](https://nes-lter-data.whoi.edu/api/events/en627.csv)
