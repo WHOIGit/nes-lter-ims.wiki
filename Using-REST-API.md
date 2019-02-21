@@ -26,6 +26,6 @@ Example URLs for all data types are given below.
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en608/bottles.csv](https://nes-lter-data.whoi.edu/api/ctd/en608/bottles.csv)
 
-* CTD bottle summary data provides blah. For example:
+* CTD bottle summary data provides a concise summary of when and where each bottle was fired. For example:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en627/bottle_summary.csv](https://nes-lter-data.whoi.edu/api/ctd/en627/bottle_summary.csv)
