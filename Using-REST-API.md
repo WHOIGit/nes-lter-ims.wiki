@@ -108,3 +108,7 @@ REST endpoints respond with JSON if no extension is specified or if the extensio
 Some JSON-only endpoints are/will be included. For example this endpoint returns a list of CTD cast numbers for en627:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en608/casts](https://nes-lter-data.whoi.edu/api/ctd/en608/casts)
+
+And this endpoint returns a list of cruises:
+
+> [https://nes-lter-data.whoi.edu/api/cruises](https://nes-lter-data.whoi.edu/api/cruises)
