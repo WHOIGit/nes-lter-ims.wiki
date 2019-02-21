@@ -1,4 +1,4 @@
-> Note: The REST API is currently experimental and subject to revision. The data provided may have quality issues and may require revision; it is provided as-is.
+> Note: The REST API is currently experimental and subject to revision. The data provided may have quality issues and may require revision; it is provided as-is. Most data currently available are from Endeavor cruises, but some Armstrong data is available.
 
 ## Overview
 
@@ -7,10 +7,12 @@ The REST API provides a set of URLs from which your code can directly access con
 Several data types are currently provided:
 * CTD casts and metadata related to them
 * Underway data
+* Station metadata
+* Event logs
 
 ## URL syntax
 
-URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by parameters. For example, to fetch CTD cast 8 from en608, use the following URL:
+URLs begin with a standard URL prefix followed by a data type indicator followed by the cruise ID followed by parameters including a final filename. For example, to fetch CTD cast 8 from en608, use the following URL:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en608/cast_8.csv](https://nes-lter-data.whoi.edu/api/ctd/en608/cast_8.csv)
 
@@ -18,14 +20,30 @@ Example URLs for all data types are given below.
 
 ### CTD URLs
 
-CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station). For example
+CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon, nearest station). For example:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv](https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv)
 
-CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software. For example
+CTD bottle data provides a list of niskins along with data from the CTD as it has been provided by the SeaBird CTD processing software. For example:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en608/bottles.csv](https://nes-lter-data.whoi.edu/api/ctd/en608/bottles.csv)
 
 CTD bottle summary data provides a concise summary of when and where each bottle was fired. For example:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en627/bottle_summary.csv](https://nes-lter-data.whoi.edu/api/ctd/en627/bottle_summary.csv)
+
+CTD profiles for each cast are available at URLs like:
+
+> [https://nes-lter.data.whoi.edu/api/ctd/en617/cast_12.csv](https://nes-lter.data.whoi.edu/api/ctd/en617/cast_12.csv)
+
+### Underway URL pattern
+
+Underway data is provided for each cruise. Use a URL based on the following pattern:
+
+> [https://nes-lter-data.whoi.edu/api/underway/ar28.csv](https://nes-lter-data.whoi.edu/api/underway/ar28.csv)
+
+### Station metadata URL pattern
+
+Station metdata briefly describes each station along with pertinent information like lat/lon. Use the following URL pattern:
+
+> [https://nes-lter-data.whoi.edu/api/stations/en617.csv](https://nes-lter-data.whoi.edu/api/stations/en617.csv)
