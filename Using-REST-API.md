@@ -40,7 +40,7 @@ CTD bottle summary data provides a concise summary of when and where each bottle
 
 CTD profiles for each cast are available at URLs like:
 
-> [https://nes-lter.data.whoi.edu/api/ctd/en617/cast_12.csv](https://nes-lter.data.whoi.edu/api/ctd/en617/cast_12.csv)
+> [https://nes-lter-data.whoi.edu/api/ctd/en617/cast_12.csv](https://nes-lter.data.whoi.edu/api/ctd/en617/cast_12.csv)
 
 ### Underway URL pattern
 
