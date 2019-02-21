@@ -62,6 +62,8 @@ For example:
 
 The following code snippets show how to read NES-LTER into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
 
+Dates and times are provided in ISO 8601 format.
+
 ### MATLAB
 
 To read data from one of these URLs from MATLAB, use the following two lines of code.
@@ -73,7 +75,7 @@ mytable = webread('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv', opt
 
 ### Python
 
-Use [Pandas](https://pandas.pydata.org/):
+Use [Pandas](https://pandas.pydata.org/) [`read_csv`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html):
 
 ```python
 import pandas as pd
