@@ -50,10 +50,39 @@ Station metadata briefly describes each station along with pertinent information
 
 Station metadata is provided per-cruise because the stations may change from cruise to cruise.
 
-### Event log data
+### Event log URLs
 
 Event logs are available for each cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions.
 
 For example:
 
 > [https://nes-lter-data.whoi.edu/api/events/en627.csv](https://nes-lter-data.whoi.edu/api/events/en627.csv)
+
+## Code snippets
+
+The following code snippets show how to read NES-LTER into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
+
+### MATLAB
+
+To read data from one of these URLs from MATLAB, use the following two lines of code.
+
+```matlab
+options = weboptions('ContentType', 'table');
+mytable = webread('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv', options);
+```
+
+### Python
+
+Use [Pandas](https://pandas.pydata.org/):
+
+```python
+import pandas as pd
+
+pd.read_csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
+```
+
+In R, use `read.csv`:
+
+```R
+read.csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
+```
