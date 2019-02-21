@@ -1,4 +1,4 @@
-> Note: The REST API is currently experimental and subject to revision. The data provided may have quality issues and may require revision; it is provided as-is. Most data currently available are from Endeavor cruises, but some Armstrong data is available.
+> Note: The REST API is currently experimental and subject to revision. The data provided may have quality issues and may be revised; it is mostly provided as-is. Most data currently available are from Endeavor cruises, but some Armstrong data is available. The number of data types supported will increase as we continue to develop the backend code and flesh out the API.
 
 ## Overview
 
