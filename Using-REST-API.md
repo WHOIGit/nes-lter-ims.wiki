@@ -92,3 +92,7 @@ In R, use `read.csv`:
 ```R
 read.csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
 ```
+
+## For developers
+
+REST endpoints respond with JSON if no extension is specified or if the extension provided is "json". The JSON format is the one provided by Pandas [to_json](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_json.html).
