@@ -79,6 +79,8 @@ options = weboptions('ContentType', 'table');
 mytable = webread('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv', options);
 ```
 
+The result is a MATLAB [table](https://www.mathworks.com/help/matlab/tables.html).
+
 ### Python
 
 Use [Pandas](https://pandas.pydata.org/) [`read_csv`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html):
