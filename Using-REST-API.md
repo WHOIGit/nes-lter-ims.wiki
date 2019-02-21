@@ -105,6 +105,6 @@ read.csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
 
 REST endpoints respond with JSON if no extension is specified or if the extension provided is "json". The JSON format is the one provided by Pandas [to_json](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_json.html).
 
-Some JSON-only endpoints are/will be included. For example this URL pattern returns a list of CTD cast numbers for en627:
+Some JSON-only endpoints are/will be included. For example this endpoint returns a list of CTD cast numbers for en627:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en608/casts](https://nes-lter-data.whoi.edu/api/ctd/en608/casts)
