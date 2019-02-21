@@ -1,4 +1,8 @@
-> Note: The REST API is currently experimental and subject to revision. The data provided may have quality issues and may be revised; it is mostly provided as-is. Most data currently available are from Endeavor cruises, but some Armstrong data is available. The number of data types supported will increase as we continue to develop the backend code and flesh out the API.
+#### What does "REST API" mean?
+
+A REST API provides a set of consistent URLs that, when fetched, return data in machine-readable form that may be used by application code.
+
+> Note: The NES-LTER REST API is currently experimental and subject to revision. The data provided are mostly "as is" and may contain quality issues. Most data currently available are from Endeavor cruises, but some Armstrong data is available. The number of data types supported will increase as we continue to develop the backend code and flesh out the API.
 
 ## Overview
 
