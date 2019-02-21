@@ -16,6 +16,6 @@ URLs begin with a standard URL prefix followed by a data type indicator followed
 
 Example URLs for all data types are given below.
 
-* CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon). For example:
+### CTD URLs
 
-[https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv](https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv)
+* CTD metadata provides a list of casts for a given cruise along with metadata about each cast (e.g., time, lat/lon). For example [https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv](https://nes-lter-data.whoi.edu/api/ctd/en617/metadata.csv)
