@@ -127,6 +127,14 @@ iso8601format <- "%Y-%m-%d %H:%M:%S"
 mydatetime <- strptime("2019-02-22 12:34:56+00:00", iso8601format, tz="UTC")
 ```
 
+### Excel
+
+The following formula will convert an ISO 8601 timestamp to an Excel date value, see [this answer](https://stackoverflow.com/a/26315881) for details.
+
+```
+=DATEVALUE(MID(A1,1,10))+TIMEVALUE(MID(A1,12,8))
+```
+
 ## For developers
 
 REST endpoints respond with JSON if no extension is specified or if the extension provided is "json". The JSON format is the one provided by Pandas [to_json](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_json.html).
