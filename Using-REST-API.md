@@ -68,7 +68,7 @@ For example:
 
 The following code snippets show how to read NES-LTER into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
 
-When possible, dates and times are provided in ISO 8601 format. Using those fields typically requires additional parsing. For some datatypes, date and/or time are provided in other formats (e.g., seconds since the beginning of a CTD cast). The date and time formats are currently not consistent across datatypes; future versions of the API will correct this problem.
+> When possible, dates and times are provided in ISO 8601 format. Using those fields typically requires additional parsing. For some datatypes, date and/or time are provided in other formats (e.g., seconds since the beginning of a CTD cast). The date and time formats are currently not consistent across datatypes; future versions of the API will correct this problem.
 
 If the URL pattern is incorrect or no data is available, the server will respond with HTTP 404, "not found".
 
