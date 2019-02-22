@@ -134,7 +134,7 @@ mydatetime <- strptime("2019-02-22 12:34:56+00:00", iso8601format, tz="UTC")
 The following formula will convert an ISO 8601 timestamp to an Excel timestamp value, see [this answer](https://stackoverflow.com/a/26315881) for details.
 
 ```
-=DATEVALUE(MID(A1,1,10))+TIMEVALUE(MID(A1,12,8))
+=DATEVALUE(MID(A2,1,10))+TIMEVALUE(MID(A2,12,8))
 ```
 
 ## For developers
