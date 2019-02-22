@@ -68,7 +68,7 @@ For example:
 
 The following code snippets show how to read NES-LTER into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
 
-> When possible, dates and times are provided in ISO 8601 format. Using those fields typically requires additional parsing, and default rules for parsing dates and times in tools such as Excel and MATLAB will often fail or produce unexpected results. For some datatypes, date and/or time are provided in separate columns in various other formats (e.g., seconds since the beginning of a CTD cast).
+> When possible, dates and times are provided in ISO 8601 format in the UTC timezone. Using those fields typically requires additional parsing, and default rules for parsing dates and times in tools such as Excel and MATLAB will often fail or produce unexpected results because of limitations of those tools. For some datatypes, date and/or time are provided in separate columns in various other formats (e.g., seconds since the beginning of a CTD cast).
 
 If the URL pattern is incorrect or no data is available, the server will respond with HTTP 404, "not found".
 
