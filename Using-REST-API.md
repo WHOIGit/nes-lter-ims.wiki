@@ -114,6 +114,8 @@ mydatenum = datenum('2019-02-22 12:34:56+00:00', iso8601format)
 
 ### Python
 
+Use Pandas [`to_datetime`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.to_datetime.html):
+
 ```python
 import pandas as pd
 
