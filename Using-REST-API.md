@@ -44,7 +44,7 @@ CTD profiles for each cast are available at URLs like:
 
 ### Underway URL pattern
 
-Underway data is provided for each cruise. Use a URL based on the following pattern:
+Underway data is provided per-cruise. Use a URL based on the following pattern:
 
 > [https://nes-lter-data.whoi.edu/api/underway/ar31.csv](https://nes-lter-data.whoi.edu/api/underway/ar31.csv)
 
@@ -58,7 +58,7 @@ Station metadata is provided per-cruise because the stations may change from cru
 
 ### Event log URLs
 
-Event logs are available for each cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions.
+Event logs are available per-cruise. The event logs are corrected to align with the other products, including correction of timestamps and positions.
 
 For example:
 
