@@ -66,7 +66,7 @@ For example:
 
 ## Code snippets
 
-The following code snippets show how to read NES-LTER into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
+The following code snippets show how to read NES-LTER data into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
 
 If the URL pattern is incorrect or no data is available, the server will respond with HTTP 404, "not found".
 
