@@ -121,7 +121,7 @@ Use Pandas [`to_datetime`](https://pandas.pydata.org/pandas-docs/stable/referenc
 ```python
 import pandas as pd
 
-mydatetime = pd.to_datetime('2019-02-22 12:34:56+00:00')
+mydatetime = pd.to_datetime('2019-02-22 12:34:56+00:00', utc=True)
 ```
 
 ### R
