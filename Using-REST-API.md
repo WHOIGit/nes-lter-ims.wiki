@@ -46,7 +46,7 @@ CTD profiles for each cast are available at URLs like:
 
 ### Underway URL pattern
 
-Underway data is provided per-cruise. Use a URL based on the following pattern:
+Underway 1-minute data is provided per-cruise. Use a URL based on the following pattern:
 
 > [https://nes-lter-data.whoi.edu/api/underway/ar31a.csv](https://nes-lter-data.whoi.edu/api/underway/ar31a.csv)
 
