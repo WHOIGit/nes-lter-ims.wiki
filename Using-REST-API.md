@@ -8,11 +8,13 @@ A REST API provides a set of consistent URLs that, when fetched, return data in 
 
 The REST API provides a set of URLs from which your code can directly access conveniently-formatted NES-LTER datasets. To do this, construct a URL according to the instructions below, and use one of the provided code snippets to fetch the data.
 
-Several data types are currently provided:
+Several data types are currently provided per cruise [https://nes-lter-data.whoi.edu/api/cruises]((list cruises available)):
 * CTD casts and metadata related to them
 * Underway data
 * Station metadata
 * Event logs
+* Nutrients
+* Chlorophyll
 
 In addition to fetching the data directly into your code, you can access the URL with your browser and download the data. The downloaded file will have a filename that distinguishes it from other similar files.
 
@@ -65,6 +67,10 @@ Event logs are available per-cruise. The event logs are corrected to align with 
 For example:
 
 > [https://nes-lter-data.whoi.edu/api/events/en627.csv](https://nes-lter-data.whoi.edu/api/events/en627.csv)
+
+### Nutrients and Chlorophyll URLs
+
+Use the pattern as above for underway/stations/events, but replace with nut or chl.
 
 ## Code snippets
 
