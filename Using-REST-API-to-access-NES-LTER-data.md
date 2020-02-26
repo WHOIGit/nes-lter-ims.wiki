@@ -2,7 +2,7 @@
 
 A REST API provides a set of consistent URLs that, when fetched, return data in machine-readable form that may be used by application code.
 
-> Note: The NES-LTER REST API is currently experimental and subject to change. Not all data is currently available. The number of data types will increase as we continue to develop the backend code and flesh out the API. During the development phase, the server will sometimes be taken down for software updates and so will be briefly unavailable. In addition, there may be bugs and errors encountered even when making correct requests.
+> Note: The NES-LTER REST API is currently experimental and subject to change. Not all data are currently available. The number of data types will increase as we continue to develop the backend code and flesh out the API. During the development phase, the server will sometimes be taken down for software updates and so will be briefly unavailable. In addition, there may be bugs and errors encountered even when making correct requests.
 
 ## Overview
 
@@ -75,6 +75,7 @@ Use the pattern as above for underway/stations/events, but replace with nut or c
 For example:
 
 > [https://nes-lter-data.whoi.edu/api/nut/en644.csv](https://nes-lter-data.whoi.edu/api/nut/en644.csv)
+
 > [https://nes-lter-data.whoi.edu/api/chl/en644.csv](https://nes-lter-data.whoi.edu/api/chl/en644.csv)
 
 ## Code snippets
