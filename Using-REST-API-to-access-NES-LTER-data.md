@@ -72,6 +72,11 @@ For example:
 
 Use the pattern as above for underway/stations/events, but replace with nut or chl.
 
+For example:
+
+> [https://nes-lter-data.whoi.edu/api/nut/en644.csv](https://nes-lter-data.whoi.edu/api/nut/en644.csv)
+> [https://nes-lter-data.whoi.edu/api/chl/en644.csv](https://nes-lter-data.whoi.edu/api/chl/en644.csv)
+
 ## Code snippets
 
 The following code snippets show how to read NES-LTER data into your preferred language using the REST API. To use each example, change the URL to the URL for whichever dataset you want.
