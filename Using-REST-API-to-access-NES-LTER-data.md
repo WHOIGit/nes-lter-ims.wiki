@@ -113,7 +113,9 @@ In R, use `read.csv`:
 read.csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
 ```
 
-In Julia:
+### Julia
+
+In Julia use the HTTP, CSV, and DataFrames packages:
 
 ```julia
 using HTTP
