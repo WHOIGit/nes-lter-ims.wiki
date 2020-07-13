@@ -113,6 +113,16 @@ In R, use `read.csv`:
 read.csv('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv')
 ```
 
+In Julia:
+
+```julia
+using HTTP
+using CSV
+using DataFrames
+
+DataFrame!(CSV.File(HTTP.get('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv').body))
+```
+
 ## Parsing dates and times
 
 When possible, dates and times are provided in ISO 8601 format in the UTC timezone. Using those fields typically requires additional parsing, and default rules for parsing dates and times in tools such as Excel and MATLAB will often fail or produce unexpected results because of limitations of those tools. For some datatypes, date and/or time are provided in separate columns in various other formats (e.g., seconds since the beginning of a CTD cast).
