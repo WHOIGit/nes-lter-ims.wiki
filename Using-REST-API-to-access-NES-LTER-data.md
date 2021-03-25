@@ -15,6 +15,7 @@ Several data types are currently provided per cruise [(list cruises available)](
 * Event logs
 * Nutrients
 * Chlorophyll
+* HPLC
 
 In addition to fetching the data directly into your code, you can access the URL with your browser and download the data. The downloaded file will have a filename that distinguishes it from other similar files.
 
@@ -68,15 +69,17 @@ For example:
 
 > [https://nes-lter-data.whoi.edu/api/events/en627.csv](https://nes-lter-data.whoi.edu/api/events/en627.csv)
 
-### Nutrients and Chlorophyll URLs
+### Nutrients, Chlorophyll, and HPLC URLs
 
-Use the pattern as above for underway/stations/events, but replace with nut or chl.
+Use the pattern as above for underway/stations/events, but replace with nut, chl, or hplc.
 
 For example:
 
 > [https://nes-lter-data.whoi.edu/api/nut/en644.csv](https://nes-lter-data.whoi.edu/api/nut/en644.csv)
 
 > [https://nes-lter-data.whoi.edu/api/chl/en644.csv](https://nes-lter-data.whoi.edu/api/chl/en644.csv)
+
+> [https://nes-lter-data.whoi.edu/api/hplc/en617.csv](https://nes-lter-data.whoi.edu/api/hplc/en617.csv)
 
 ## Code snippets
 
