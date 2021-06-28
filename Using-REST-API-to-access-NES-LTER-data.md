@@ -19,7 +19,9 @@ Several data types are currently provided per cruise [(list cruises available)](
 
 In addition to fetching the data directly into your code, you can access the URL with your browser and download the data. The downloaded file will have a filename that distinguishes it from other similar files.
 
-When you request data from a URL, there are two reasons why you might get a 404 "not found" response. One is if your URL is not correctly formatted according to the REST URL syntax; the other is that the requested data is not available.
+When you request data from a URL, there are two reasons why you might get a 404 "not found" response. One is if your URL is not correctly formatted according to the REST URL syntax; the other is that the requested data are not available.
+
+You can view the README for each data type to learn more about what data are available. 
 
 ## URL syntax
 
@@ -80,6 +82,16 @@ For example:
 > [https://nes-lter-data.whoi.edu/api/chl/en644.csv](https://nes-lter-data.whoi.edu/api/chl/en644.csv)
 
 > [https://nes-lter-data.whoi.edu/api/hplc/en617.csv](https://nes-lter-data.whoi.edu/api/hplc/en617.csv)
+
+### README URL patterns
+
+In general, to view the README, simply type /README at the end of your URL pattern ([link to code with the complete set of README URL patterns](https://github.com/WHOIGit/nes-lter-ims/blob/79b434285fcf34645adc3165781d3bf56ea3c733/nlweb/api/urls.py#L7)).
+
+For example:
+
+> [https://nes-lter-data.whoi.edu/api/ctd/en617/README](https://nes-lter-data.whoi.edu/api/ctd/en617/README)
+
+> [https://nes-lter-data.whoi.edu/api/nut/README](https://nes-lter-data.whoi.edu/api/nut/README)
 
 ## Code snippets
 
