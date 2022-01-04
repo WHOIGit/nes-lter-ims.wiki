@@ -8,7 +8,8 @@ A REST API provides a set of consistent URLs that, when fetched, return data in 
 
 The REST API provides a set of URLs from which your code can directly access conveniently-formatted NES-LTER datasets. To do this, construct a URL according to the instructions below, and use one of the provided code snippets to fetch the data.
 
-Several data types are currently provided per cruise [(list cruises available)](https://nes-lter-data.whoi.edu/api/cruises):
+Several data types are currently provided per cruise:<br>
+List of cruises available ([csv](https://nes-lter-data.whoi.edu/api/cruises/metadata.csv)) ([json](https://nes-lter-data.whoi.edu/api/cruises))
 * CTD casts and metadata related to them
 * Underway data
 * Station metadata
