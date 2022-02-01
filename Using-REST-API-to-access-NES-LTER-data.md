@@ -50,6 +50,8 @@ CTD profiles for each cast are available at URLs like:
 
 > [https://nes-lter-data.whoi.edu/api/ctd/en617/cast_12.csv](https://nes-lter-data.whoi.edu/api/ctd/en617/cast_12.csv)
 
+Please note that column headers for CTD bottle data and profiles are described in the SeaBird Data Processing Software Manual, Appendix VI: Output Variable Names, e.g., pp. 161 - 174 [at this link](https://drive.google.com/file/d/1xoKIx9YGnGYJffILWn078hu1BKL6pBpc/view?usp=sharing).
+
 ### Underway URL pattern
 
 Underway 1-minute data is provided per-cruise. Use a URL based on the following pattern:
