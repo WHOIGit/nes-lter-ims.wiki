@@ -169,6 +169,11 @@ mydatetime = pd.to_datetime('2019-02-22 12:34:56+00:00', utc=True)
 ### R
 
 ```R
+mydatetime <- as.POSIXlt("2019-02-22 12:34:56+00:00", tz="UTC")
+```
+or
+
+```R
 iso8601format <- "%Y-%m-%d %H:%M:%S"
 mydatetime <- strptime("2019-02-22 12:34:56+00:00", iso8601format, tz="UTC")
 ```
