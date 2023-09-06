@@ -107,7 +107,8 @@ If the URL pattern is incorrect or no data is available, the server will respond
 To read data from one of these URLs from MATLAB, use the following two lines of code.
 
 ```matlab
-options = weboptions('ContentType', 'table', 'Timeout', 30);
+myreadtable = @(filename)readtable(filename,'Delimiter',',');
+options = weboptions('ContentType', 'table', 'Timeout', 30,'ContentReader',myreadtable);
 mytable = webread('https://nes-lter-data.whoi.edu/api/ctd/en608/cast_7.csv', options);
 ```
 
